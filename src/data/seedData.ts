@@ -3,9 +3,9 @@ import type { Assignment, Submission, User } from '../types/index';
 export const SEED_USERS: User[] = [
   { id: 'admin-1', name: 'Dr. Arvind Sharma', email: 'arvind.sharma@uni.edu', role: 'admin', department: 'Computer Science' },
   { id: 'admin-2', name: 'Prof. Neha Verma', email: 'neha.verma@uni.edu', role: 'admin', department: 'Software Engineering' },
-  { id: 'stu-1', name: 'Hariom Sharan', email: 'hariom@student.edu', role: 'student', department: 'CSE Final Year' },
+  { id: 'stu-1', name: 'Hariom', email: 'hariom@student.edu', role: 'student', department: 'CSE Final Year' },
   { id: 'stu-2', name: 'Aditi', email: 'aditi@student.edu', role: 'student', department: 'CSE Final Year' },
-  
+  { id: 'stu-3', name: 'Rohit', email: 'rohit@student.edu', role: 'student', department: 'CSE Final Year' },
 ];
 
 export const SEED_ASSIGNMENTS: Assignment[] = [
@@ -16,7 +16,7 @@ export const SEED_ASSIGNMENTS: Assignment[] = [
     dueDate: '2026-12-22',
     driveLink: 'https://drive.google.com/drive/folders/example1',
     createdBy: 'admin-1',
-    assignedTo: ['stu-1', 'stu-2', 'stu-3', 'stu-4', 'stu-5'],
+    assignedTo: ['stu-1', 'stu-2', 'stu-3'],
     createdAt: '2026-12-10T10:00:00Z',
   },
   {
@@ -36,7 +36,7 @@ export const SEED_ASSIGNMENTS: Assignment[] = [
     dueDate: '2026-12-28',
     driveLink: 'https://drive.google.com/drive/folders/example3',
     createdBy: 'admin-2',
-    assignedTo: ['stu-1', 'stu-4', 'stu-5'],
+    assignedTo: ['stu-1',],
     createdAt: '2026-12-12T14:00:00Z',
   },
 ];

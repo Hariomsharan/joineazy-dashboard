@@ -53,7 +53,7 @@ export const LoginScreen: React.FC = () => {
               <GraduationCap className="w-5 h-5" />
               <h2 className="font-semibold text-sm uppercase tracking-wider">Students</h2>
             </div>
-            <div className="space-y-2.5 max-h-[300px] overflow-y-auto pr-1">
+            <div className="space-y-2.5 max-h-75 overflow-y-auto pr-1">
               {students.map((stu) => (
                 <button
                   key={stu.id}
